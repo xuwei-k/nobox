@@ -15,6 +15,6 @@ addSbtPlugin("com.github.scalaprops" % "sbt-scalaprops" % "0.7.0")
 
 addSbtPlugin("org.scala-js" % "sbt-scalajs" % "1.23.0")
 
-addSbtPlugin("org.scala-native" % "sbt-scala-native" % "0.5.13")
+addSbtPlugin("org.scala-native" % "sbt-scala-native" % "0.5.14")
 
 addSbtPlugin("com.eed3si9n" % "sbt-salad-days" % "0.2.0")
